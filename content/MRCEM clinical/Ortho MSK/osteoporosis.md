@@ -1,0 +1,21 @@
+> [[Neck of femur fracture]] pathways exist to integrate good frailty care with ortho...
+
+|                               | Low bone density                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**                  | - lack of physical stress on bones<br>- lack of vitamin C<br>- postmenopausal ↓ oestrogen<br>- [[Cushing's syndrome]] <br>- malnutrition                                                                                                                                                                                                                                                                                                      |
+| **Epidemiology**              | Risk factors include: previous fragility fracture, current/frequent recent use of oral corticosteroids, history of falls, BMI <18.5 kg/m2, smoker, alcohol >14 units/week, etc                                                                                                                                                                                                                                                                |
+| **Clinical presentation**     | Have this slightly ominous sentence from BMJ best practice: "Osteoporosis is asymptomatic until fracture occurs."                                                                                                                                                                                                                                                                                                                             |
+| **Pathogenesis**              | ↓ bone mass (i.e. bone matrix) = ↓ osteoblastic activity                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Diagnostic investigations** | DEXA                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| **Management**                | Lifestyle advice: regular exercise, diet, ⛔️ smoking/alcohol  <br>*Pharm:* <br>- Ca, Vit D supplementation<br>- bisphosphonates - first line for post-menopausal osteoporosis and glucocorticoid-associated osteoporosis. If not tolerated: raloxifene, denosumab (RANKL inhibitor)<br>- r/v after 5y of treatment <br><br>Treat without assessment if: women with previous fragility fracture, OR anyone age>70 on high dose corticosteroids |
+
+
+#orthopaedics #core-condition 
+## related topics 
+[[Calcium balance]]
+[[Neck of femur fracture]]
+## sources/links 
+https://bnf.nice.org.uk/treatment-summaries/osteoporosis/
+https://www.bgs.org.uk/care-of-patients-with-fragility-fracture-blue-book
+
+![[footer]]

@@ -1,0 +1,18 @@
+
+|                               | subset of [[pre-eclampsia]]                                                                                                                                                                                                                                                                                                                   |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**                  | Common in critically ill pregnant patients... Incidence 6% pregnancies?!                                                                                                                                                                                                                                                                      |
+| **Epidemiology**              |                                                                                                                                                                                                                                                                                                                                               |
+| **Clinical presentation**     | Symptoms: RUQ pain (liver haematoma)<br><br>Diagnostic criteria:<br>- haemolysis<br>- increased LDH (> 600 U/L)<br>- increased AST (>or= 70 U/L)<br>- low platelets < 100 x 10(9)/L.<br>Bloods: [[MAHA]], raised LFTs, [[Thrombocytopenia]]                                                                                                   |
+| **Pathogenesis**              | [[Endothelial function\|endothelial]] and microvascular damage from platelet activation and increased vascular tone                                                                                                                                                                                                                           |
+| **Diagnostic investigations** |                                                                                                                                                                                                                                                                                                                                               |
+| **Management**                | Delivery if after 34/40 or to save maternal life<br>Treat DIC, multiorgan failure etc.<br>![[Impending bleeding doom]]<br><br>2g Mg - seizure prophylaxis or treatment <br>Antihypertensives - labetalol, hydralazine or nifedipine<br><br>Liver bleeding - control coagulopathy, embolisation<br>Might be similar phenotype to atypical HUS? |
+| **Complications**             | Bleeding: haemorrhagic stroke, liver haemorrhage, placental abruption - which may cause placental abruption                                                                                                                                                                                                                                   |
+
+#gynae-obstetrics #haematology #HPB 
+## sources/links 
+- https://litfl.com/hellp-syndrome/
+- https://emcrit.org/ibcc/preeclampsia/
+- https://www.rcemlearning.co.uk/reference/hypertensive-disorders-in-pregnancy-hellp/
+
+![[footer]]

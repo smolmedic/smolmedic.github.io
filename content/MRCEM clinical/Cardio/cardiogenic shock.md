@@ -1,0 +1,17 @@
+> *[[Cardiology MRCEM syllabus]]*
+
+|                           | "insufficient cardiac output leading to end organ damage"                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**              | See [[acute heart failure]].<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| **Clinical presentation** | Fluid-refractory hypotension<br>Highly heterogenous population (see [Jung et al 2025](https://link.springer.com/article/10.1007/s00134-024-07618-x) review) - chronic heart failure => long-term compensation mechanisms                                                                                                                                                                                                                                                                                                                                                                             |
+| **Management**            | Treat underlying cause - most cardiogenic shock has an ischaemic cause<br>A/B: PEEP can ↓ afterload?<br>C: <br>- Rate: aiming HR 80-100?<br>- Rhythm: sinus rhythm = atrial kick contribution to filling<br>- Preload: tinker with caution<br>- Afterload: <br>	- ↑ systemic vascular resistance to improve coronary perfusion? - however shocked patients are usually already maximally vasoconstricted<br>	- Inodilators (milrinone, dobutamine) to reduce afterload?<br>	- and/or pulmonary vasodilators to reduce RV afterload?<br>- Contractility:<br>	- Dobutamine to improve LV contractility |
+
+#icu #cardiac-pathology 
+## related topics 
+[[acute heart failure]]
+## sources/links 
+- https://derangedphysiology.com/main/required-reading/cardiovascular-intensive-care/Chapter-113/cardiogenic-shock
+- https://criticalcarereviews.com/conditions/acute-heart-failure
+- https://link.springer.com/article/10.1007/s00134-024-07618-x
+
+![[footer]]

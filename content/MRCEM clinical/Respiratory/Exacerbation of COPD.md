@@ -1,0 +1,21 @@
+## [[COPD]]
+bronchospasm, mucosal oedema, ↑ sputum → ↑ dynamic hyperinflation
+
+|                               | Headline                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **History**                   | infective (_H. influenzae, Strep pneumo_), pollutants. More common in winter.                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Examination**               |                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Diagnostic investigations** |                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Differentials**             | Pneumothorax, PE, (cardiogenic) pulmonary oedema, OHS (! - especially if not wheezy), resp depression e.g. from [[opioid toxicity]]<br>Overlap with [[asthma]] or [[Bronchiectasis]]                                                                                                                                                                                                                                                                          |
+| **Immediate management**      | - Neb bronchodilators<br>- Try to choose abx that patient hasn't had recently <br>-- COPD patients may be colonised? <br><br>- NIV/HFNO over invasive ventilation<br>➥ BTS: pH <7.35 and PaCO2 >6.5kPa → start NIV within 1h if appropriate<br>➥ Start low e.g. 15/3 → titrate to RR initially<br><br>- Manage autoPEEP in spontaneously breathing patients? → anxiolysis<br><br>- Over-oxygenation risk lies in V-Q matching with pulmonary vasodilation...? |
+| **Ongoing management**        |                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+
+# the intubated copd patient
+- Difficult decision that everyone would like to avoid
+- May be needed with multiorgan failure
+- [[Lung protective ventilation]] - avoid autoPEEP
+
+## sources/links 
+https://emcrit.org/ibcc/AECOPD/
+
+![[footer]]

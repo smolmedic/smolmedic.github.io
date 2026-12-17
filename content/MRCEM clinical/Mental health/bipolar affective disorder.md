@@ -1,0 +1,9 @@
+
+|                           | Headline                                                                                                                                                                                                                                                                                  |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**              | Diagnosed after ≥2 episodes (≥1 hypo/manic episode). Type 1: manic episode; Type 2: hypomania.                                                                                                                                                                                            |
+| **Epidemiology**          |                                                                                                                                                                                                                                                                                           |
+| **Clinical presentation** | mania: psychomotor agitation, racing thoughts, euphoria → grandiosity ("special powers"). Psychotic phenomena will be mood-congruent (vs schizophrenia etc). Dysphoria → irritability. <7d = hypomania<br><br>Mania vs hypomania: hypomania = shorter duration, better function<br>*Ddx:* |
+| **Management**            | *Non-pharm:* sleep mx/hygiene; psychoeducation (re. triggers)<br>*Pharm:* 1st line stabiliser: Lithium (good for suicide prevention)<br>➥ Alternatives: Sodium valproate, lamotrigine<br>➥ Some antipsychotics have mood stabilising effects                                              |
+
+#mental-health 

@@ -1,0 +1,22 @@
+
+|                               | On the spectrum of ischaemic heart disease                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**                  | It's ischaemia!                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| **Clinical presentation**     | Classic "cardiac" chest pain: pain on exertion, relieved with rest.<br>"New onset angina should be considered unstable angina in the first instance" 👀                                                                                                                                                                                                                                                                                                                                        |
+| **Pathogenesis**              |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| **Diagnostic investigations** | 1st line: resting ECG. <br>- If ischaemic changes, then CT coronary angiography if no hx CAD, or myocardial perfusion/stress echo/functional imaging<br>- Functional tests (exercise ECG) if history of CAD<br>- FBC - exclude anaemia                                                                                                                                                                                                                                                         |
+| **Acute management**          | Short-acting nitrate - max 2 doses 5 min apart before 999<br>- use before planned exertion<br>- Unstable angina: rest pain/with minimal exertion<br>• s/e: flushing, headache, light-headedness                                                                                                                                                                                                                                                                                                |
+| **Chronic management**        | 1st line: beta-blocker OR rate-limiting/dihydropyridine CCB THEN beta-blocker AND<br>nifedipine/amlodipine<br>THEN long-acting nitrate (e.g. isosorbide mononitrate), nicorandil, ivabradine, ranolazine<br>3rd drug only added if revascularisation impossible<br>Lifestyle advice: weight loss, diet etc.<br>*Secondary prevention:* antiplatelets (low-dose aspirin), or clopidogrel with stroke/peripheral arterial disease; ACE-i, statins (stabilise coronary plaque), antihypertensives |
+# DVLA advice
+- Group 1
+	- no need to inform DVLA
+	- stop driving if symptomatic at rest, with emotion, while driving
+	- resume when symptoms well-controlled 
+- Group 2
+	- The person must not drive and must notify the DVLA when symptoms occur.
+
+#cardio 
+
+## sources/links 
+https://cks.nice.org.uk/topics/angina/
+https://litfl.com/acute-coronary-syndromes/

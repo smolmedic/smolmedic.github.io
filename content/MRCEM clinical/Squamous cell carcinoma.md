@@ -1,0 +1,12 @@
+
+|                               | Headline                                                                                                                                                                                                                                                                        |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**                  | Dist: areas of high sun exposure e.g. head, neck, ear - though not always. <br>Risk factors: age >60, sun exposure, smoking, HPV, immunosuppression (e.g. solid organ transplant recipients, CLL, RA), chronic inflammatory skin conditions. Actinic keratosis = pre-cancerous. |
+| **Epidemiology**              |                                                                                                                                                                                                                                                                                 |
+| **Clinical presentation**     | rapidly growing, non-healing erythematous papule/plaque/ulcer, pain/∆ sensation                                                                                                                                                                                                 |
+| **Pathogenesis**              |                                                                                                                                                                                                                                                                                 |
+| **Diagnostic investigations** | Dermatoscopy: keratinisation = white structureless areas; white perifollicular circles, blood spots                                                                                                                                                                             |
+| **Management**                | >4mm = ↑ risk<br>• >90% 5y survival<br>• 2-5% met rate<br>• F/u every 3-6/12 for 2y, then 3y after diagnosis<br>• Advice on self-examination                                                                                                                                    |
+
+
+#oncology #dermatology 

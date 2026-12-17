@@ -1,0 +1,16 @@
+
+|                               | Non-progressive, neurodevelopmental disorder - most common childhood disability                                                                                                                                                                                                                                                      |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Etiology**                  | CNS lesion sustained before 2y of age: maternal infection, peripartum asphyxia, stroke/brain injury, postnatal trauma/hypoxia/infection                                                                                                                                                                                              |
+| **Epidemiology**              | 2-3/1000 births.                                                                                                                                                                                                                                                                                                                     |
+| **Clinical presentation**     | Motor impairment, spasticity (80%), dystonia, dysphasia, sensory/proprioceptive loss<br><br>- classified by distribution – bilat spasticity, diplegic spasticity, unilat hemiplegic spasticity (motor cortex damage)<br>- Most common delayed milestones: not sitting by 8m, not walking by 18m, hand preference before 1y<br>*Ddx:* |
+| **Pathogenesis**              |                                                                                                                                                                                                                                                                                                                                      |
+| **Diagnostic investigations** |                                                                                                                                                                                                                                                                                                                                      |
+| **Management**                | Holistic - early intervention <br>Green (i.e. probably effective):<br>- botox<br>- baclofen, diazepam<br>- occupational therapy<br>- selective dorsal rhizotomy <br>- training based interventions                                                                                                                                   |
+| **Prevention**                |                                                                                                                                                                                                                                                                                                                                      |
+#neurodevelopment #neurology 
+
+## sources/links 
+https://bestpractice.bmj.com/topics/en-gb/674
+
+![[footer]]

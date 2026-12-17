@@ -1,0 +1,17 @@
+
+|                               | Headline                                                                                                                                                                                                                                                                                                                                      |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**                  | Disproportionate inflammatory response in immature bowel to enteral feeding.<br>Site: terminal ileum, caecum, ascending colon. <br>Onset: most common in week 2-3 of life.                                                                                                                                                                    |
+| **Epidemiology**              | *Risk factors:* very low birth weight infants most at risk. Prematurity (↑ if <32/40), IUGR, hypoxia, polycythaemia, exchange transfusion<br>1-5% incidence in the NICU population!                                                                                                                                                           |
+| **Clinical presentation**     | Think intra-abdominal septic picture.<br>abdo pain + distension, [[rectal bleeding]], bilious vomiting.<br>All other nasty sequelae of sepsis: [[Disseminated intravascular coagulation]], intestinal perforation, hepatic portal venous gas<br>*Radiology:* portal venous gas, pneumatosis intestinalis, dilated bowel loops, thumb printing |
+| **Pathogenesis**              |                                                                                                                                                                                                                                                                                                                                               |
+| **Diagnostic investigations** |                                                                                                                                                                                                                                                                                                                                               |
+| **Management**                | - Fluid resuscitation<br>- Broad spectrum antibiotics - for gut translocation, hence gram neg and anaerobic cover<br>- TPN<br>- Immunomodulation: steroids? probiotics?<br>- Surgical interventions: resection, drainage, anastomosis                                                                                                         |
+| **Prevention**                | Breast milk, gradual introduction of enteral feeding in preterm infants                                                                                                                                                                                                                                                                       |
+#needs-sources #incomplete #neonates 
+
+## sources/links 
+- https://dontforgetthebubbles.com/necrotising-enterocolitis/
+- https://www.gosh.nhs.uk/conditions-and-treatments/conditions-we-treat/necrotising-enterocolitis/
+
+![[footer]]

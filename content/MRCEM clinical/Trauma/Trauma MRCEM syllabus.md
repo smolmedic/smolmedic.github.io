@@ -1,0 +1,16 @@
+
+| **Clinical Presentations**                                                                                         | **Condition / Issues**                                                                                                        |
+| ------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| **TP1.** [[Head injury]]                                                                                           | **TC1.** [[compartment syndrome]]                                                                                             |
+| **TP2.** Spinal injury - [[Spinal injury in children]] <br>[[C-spine fractures]]<br>[[Traumatic spinal fractures]] | **TC2.** Limb and joint injury including bony, musculo-tendinous and complications                                            |
+| **TP3.** [[Chest and lung injury]]                                                                                 | **TC3.** [[Electrical injury]]                                                                                                |
+| **TP4.** Major vascular injury                                                                                     | **TC4.** [[Salter-Harris classification]]                                                                                     |
+| **TP5.** Abdominal injury                                                                                          | **TC5.** Infection – paronychia, pulp space, flexor sheath, nail bed, amputations etc.<br>- [[Pyogenic flexor tenosynovitis]] |
+| **TP6.** [[Pelvic injury]]                                                                                         | **TC6.** Animal bites including human - [[bite injuries]]                                                                     |
+| **TP7.** Limb and joint injury<br>[[Shoulder dislocation]]<br>[[Elbow injury]]<br>[[wrist injuries]]               | **TC7.** Injury to bladder, urethra, testes or penis                                                                          |
+| **TP8.** [[Burns]]                                                                                                 |                                                                                                                               |
+| **TP9.** Inhalational injury                                                                                       |                                                                                                                               |
+| **TP10.** Wounds - [[Wound closure]]                                                                               |                                                                                                                               |
+
+
+#curriculum #trauma #intermediate-syllabus

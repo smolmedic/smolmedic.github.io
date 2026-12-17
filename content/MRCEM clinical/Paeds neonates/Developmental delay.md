@@ -1,0 +1,15 @@
+
+|                               | Headline                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **History**                   | what is the parental concern?<br>➥ What aspect of development affected?<br>➥➥ Global, i.e. all skill areas affected<br>➥➥ Motor (red flag: not walking by 18m)<br>➥➥ Speech (red flag: no speech by 18m)<br>➥➥ Cognitive function<br>➥➥ developmental co-ordination disorder (dyspraxia): difficulty learning fine motor skills, motor planning, proprioception, ± specific skills affected<br>➥ Birth history, maternal infection<br>➥ Lost any developmental milestones? |
+| **Examination**               | MSK, neurological<br>➥ Calf hypertrophy → [[Muscular dystrophy]]<br>➥ Gait, falls, able to jump?<br>➥ Examine back for neurocutaneous signs                                                                                                                                                                                                                                                                                                                                |
+| **Diagnostic investigations** | ➥ global delay (≥2 developmental domains)<br>➥ ≥2 sd below mean, severe/profound ↓ IQ<br><br>FBC, U&E, LFT, TFT, bone profile, CK, lactate, ammonia, urate, blood gases, glucose, iron<br>➥ Genetics: karyotype, fragile X screen<br>➥ Urine: glycosaminoglycans, organic acids, amino acids ([[inborn errors of metabolism]])<br>Cognitive function: IQ (language/motor skills limits)                                                                                    |
+| **Differentials**             | *Motor delay:* [[Cerebral palsy]](most common), muscular dystrophy (if CK↑↑)<br>- hypothyroid<br>- nutritional deficiency, Fe deficiency <br>- [[inborn errors of metabolism]]                                                                                                                                                                                                                                                                                             |
+
+#paeds #development 
+
+## related topics 
+[[Autism]]
+[[Developmental history]]
+
+![[footer]]

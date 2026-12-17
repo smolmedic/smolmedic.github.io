@@ -1,0 +1,14 @@
+|                               | Defined as rupture of membranes before start of labour                                                                                                                                                                                                                        |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**                  | At <37/40 = preterm premature rupture of membranes. Risk of infection! Conversely, infection can lead to ROM without labour                                                                                                                                                   |
+| **Epidemiology**              | RF: history preterm labour, PV bleed, smoking.                                                                                                                                                                                                                                |
+| **Clinical presentation**     | sterile speculum o/e instead of vaginal o/e                                                                                                                                                                                                                                   |
+| **Pathogenesis**              |                                                                                                                                                                                                                                                                               |
+| **Diagnostic investigations** | Fibronectin - swab from discharge or on speculum                                                                                                                                                                                                                              |
+| **Management**                | *Complications:* prematurity, sepsis, pulmonary hypoplasia, cord prolapse, abruption<br>Erythromycin QDS (NICE)<br>Steroid if 24-33+6/40<br>Preferably deliver before 96h. Monitor baby 2hrly after birth for infection<br>➥ If GBS +ve, give GBS prophylaxis + induce labour |
+| **Prevention**                |                                                                                                                                                                                                                                                                               |
+#gynae-obstetrics 
+## related topics 
+[[Group B Strep congenital infection]]
+[[Maternal sepsis]]
+

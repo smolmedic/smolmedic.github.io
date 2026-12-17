@@ -1,0 +1,13 @@
+
+|                               | Headline         |
+| ----------------------------- | ---------------- |
+| **Etiology**                  |                  |
+| **Epidemiology**              |                  |
+| **Clinical presentation**     | *Ddx:*           |
+| **Pathogenesis**              |                  |
+| **Diagnostic investigations** |                  |
+| **Management**                | *Complications:* |
+| **Prevention**                |                  |
+
+
+#incomplete #dermatology 

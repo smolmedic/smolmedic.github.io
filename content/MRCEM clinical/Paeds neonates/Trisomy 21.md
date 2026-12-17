@@ -1,0 +1,17 @@
+|                               | Headline                                                                                                                                                                                                                                                                                                                                                                |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**                  | **Risk factors:** ↑ maternal age, ~FHx                                                                                                                                                                                                                                                                                                                                  |
+| **Epidemiology**              | Most common (genetic) cause of intellectual impairment/disability in children.                                                                                                                                                                                                                                                                                          |
+| **Clinical presentation**     | Classic features - up-slanting palpebral fissures, bilateral epicanthal folds, relative macroglossia, micrognathia, low-set ears, high arched palate, ligamentous laxity (atlantoaxial instability), short neck, single palmar crease                                                                                                                                   |
+| **Diagnostic investigations** |                                                                                                                                                                                                                                                                                                                                                                         |
+| **Management**                | screening/monitoring for conditions more common in people with trisomy 21:<br>- Alzheimer's<br>- Blood malignancy - transient abnormal myelopoiesis<br>- Cardiac (secundum [[atrial septal defect]], VSD, endocardial cushion defect)<br>- Duodenal atresia/Hirschsprung's disease<br>- Endocrine (thyroid disease) complications<br>- Cataracts/ nystagmus/keratoconus |
+| **National screening**        | See [[combined screening]]                                                                                                                                                                                                                                                                                                                                              |
+#genetics #development 
+
+Implications in trauma
+- atlantoaxial instability/laxity
+
+Implications in sepsis management 
+- delays in diagnosis - not recognising behavioural differences, abnormal thermoregulation
+
+![[footer]]

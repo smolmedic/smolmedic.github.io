@@ -1,0 +1,14 @@
+
+|                               | Headline                                                                                                                                                                                                                                                                           |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**                  | age 20-45. Most common type: germ cell tumour → seminoma/teratoma                                                                                                                                                                                                                  |
+| **Epidemiology**              | white Caucasian, cryptorchidism, HIV (↑ risk seminoma)                                                                                                                                                                                                                             |
+| **Clinical presentation**     | hard, non-tender mass ± hydrocele. <br>*Ddx:* hydrocele, hernia                                                                                                                                                                                                                    |
+| **Pathogenesis**              |                                                                                                                                                                                                                                                                                    |
+| **Diagnostic investigations** | MSU, tumour markers (b-HCG, AFP (more sensitive for metastatic cancers)<br><br>1st line: USS (even for impalpable masses) - NOT biopsy through skin<br><br>*Histology:* large cells with abundant cytoplasm and admixed lymphocytes; tigroid type pattern (dense and light stripes |
+| **Management**                | Radical inguinal orchidectomy. Good prognosis as highly radiosensitive (seminoma)/chemosensitive (germ cell).<br><br>Metastatic cancers also have high survival rates. Mets: locally to epididymis etc.                                                                            |
+| **Prevention**                |                                                                                                                                                                                                                                                                                    |
+
+#urology #needs-sources 
+## sources/links 
+https://www.pathologyoutlines.com/topic/testisseminomas.html

@@ -1,0 +1,20 @@
+
+|                               | Since the [[Vaccination schedule\|Hib vaccine]], more often an illness of adulthood                                                                                                                                                                                                                                                                                                                       |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**                  | Hib, Strep pneumo                                                                                                                                                                                                                                                                                                                                                                                         |
+| **Epidemiology**              | Epid: M>F in kids.                                                                                                                                                                                                                                                                                                                                                                                        |
+| **Clinical presentation**     | impending airway disaster... in an unvaccinated child? <br>➥ Rapid onset aphasia/dysphagia (drooling)  <br>➥ Rapid onset laryngeal voice change  <br>➥ systemically unwell  <br>➥ Rapid onset (within 24h)  <br>➥ holding head and neck in extension<br>+/- trismus/[[acute dystonia\|torticollis]] (collection in deep neck space) ⇒ sore throat + torticollis or neck swelling + torticollis = call ENT |
+| **Pathogenesis**              |                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **Diagnostic investigations** | Ddx: retropharyngeal abscess, Ludwig’s angina                                                                                                                                                                                                                                                                                                                                                             |
+| **Management**                | ➥ In kids: "place of safety" - theatre/anaesthetic room in case intubation needed... though not routinely needed<br>➥ IV ceftriaxone<br>➥ Adrenaline neb, IV dexamethasone (↓ airway oedema)<br>➥ Red flags for impending airway doom: neck stiffness, stridor, tripoding                                                                                                                                 |
+| **Complications**             | *[[Retropharyngeal abscess]]* - sore throat, fever, neck stiffness, stridor                                                                                                                                                                                                                                                                                                                               |
+
+
+#airway #ent 
+## related topics 
+[[sore throat]]
+
+## sources/links 
+- https://litfl.com/tonsillitis-and-the-bull/ 
+- https://litfl.com/ct-case-074/
+- https://dontforgetthebubbles.com/finding-the-needle-without-using-one/

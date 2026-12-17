@@ -1,0 +1,12 @@
+No, I'm not entirely sure why I need a page in my EM studying, but here it is.
+
+|                               | Headline                                                                                                                                                                                                                          |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Etiology**                  | ↓copper incorporation into caeruloplasmin in hepatocytes, ↓ biliary copper excretion ⇒ Cu accumulation in liver, CNS. Autosomal recessive mutation in ATP7B                                                                       |
+| **Epidemiology**              |                                                                                                                                                                                                                                   |
+| **Clinical presentation**     | - *children*: liver disease (hepatitis, cirrhosis, liver failure)<br>- *Young adults*: tremor, dysarthria, dysphagia, dyskinesia, dementia, parkinsonism, mood changes<br>- Kayser-Flesicher rings, hemolysis, hypermobile joints |
+| **Pathogenesis**              |                                                                                                                                                                                                                                   |
+| **Diagnostic investigations** | ➥ high urine Cu excretion (>100ug), ↓ serum Cu, ↓ serum caeruloplasmin (falsely low with ↓ protein)<br>➥ signs of haemolysis<br>➥ MRI: basal ganglia, fronto-temp, cerebellum, brainstem                                          |
+| **Management**                | Lifestyle: avoid copper-rich foods<br>➥ Penicillamine (500mg/6-8h PO) lifelong<br>➥ S/e: nausea, rash, ↓ WCC/Hb/Plt, lupus<br>➥ Monitor FBC, urinary Cu, monitor for ↓ WCC<br>➥ Pre-cirrhotic liver damage is reversible!         |
+| **Prevention**                |                                                                                                                                                                                                                                   |
+#HPB 

@@ -1,0 +1,16 @@
+
+|                               | Headline                                                                                                                                                                                                                                                                                                                                                        |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **History**                   | ➥ Timecourse of onset <br>➥ B symptoms<br>➥ symptoms of [[hyperthyroidism]] or [[hypothyroidism]]?<br>➥ painful/painless?<br>                                                                                                                                                                                                                                   |
+| **Examination**               | Which zone in the neck?                                                                                                                                                                                                                                                                                                                                         |
+| **Diagnostic investigations** | FBC, CRP, TFTs... <br>USS neck                                                                                                                                                                                                                                                                                                                                  |
+| **Differentials**             |                                                                                                                                                                                                                                                                                                                                                                 |
+| **Immediate management**      | Stridor → [[Impending airway doom]]<br>Urgent ENT referral if:<br>- unexplained thyroid lump. <br>- lump and unexplained hoarseness/voice change; cervical/supraclavicular lymphadenopathy<br>- Sudden onset of a rapidly expanding painless thyroid mass<br>- Other red flags for malignancy, or associated compressive symptoms (breathlessness or dysphagia) |
+| **Ongoing management**        |                                                                                                                                                                                                                                                                                                                                                                 |
+
+
+#ent #endocrine-thyroid #core-presentation #incomplete 
+
+## sources/links 
+https://productivemedic.com/differential-diagnosis/neck-swelling/
+https://cks.nice.org.uk/topics/neck-lump/management/thyroid-lump/

@@ -1,0 +1,30 @@
+
+|                               | Headline                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **History**                   | ➥ duration, permanent/transient, progression  <br>➥ where affected: degree, central/peripheral<br>➥ distribution (unilat/bilat), painful (anterior cause)<br>➥ Associated s/s: Headache, ophthalmoplegia, flashers/floaters<br>➥ Risk factors: AF, bleeding disorders, Poorly controlled DM, Amaurosis fugax  <br>➥ DHx: methanol, quinine (in overdose)                                                                                                                                                    |
+| **Examination**               | General inspection - outer to inner, surface to deep<br>➥ eyelid, eyelashes, conjunctiva, corneal opacities, foreign bodies<br>➥ corneal reflex - will be blunted by local anaesthetic!<br>➥ Acuity - Snellen chart (can print off), pt wearing glasses if they usually wear<br>➥ Colour vision - use red object if no Ishihara plates<br>➥ Fundoscopy - most important in non-ophthal setting is to check optic disk<br>-- optimise: dark room, pt to fixate on a faraway spot<br>-- Document what you try |
+| **Diagnostic investigations** | See fundoscopy findings below.                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| **Differentials**             | ➥ embolic: amaurosis fugax, CRAO<br>➥ CRVO (central retinal vein occlusion) - sudden, painless, unilateral<br>➥ Ischaemic optic neuropathy<br>➥ vitreous haemorrhage<br>➥ optic neuritis<br>➥ fat embolus - in trauma context <br>➥ retinal detachment: sudden painless, progressive visual field loss with new floaters/flashers                                                                                                                                                                           |
+| **Immediate management**      | ➥ CRAO: treat like stroke with risk factor management; possible role for ocular massage?!<br>➥ See [[Acute closed-angle glaucoma]]<br>➥ Temporal arteritis: 60mg prednisolone and arrange temporal artery biopsy<br>➥ retinal detachment: same day ophthal r/v if any sight-threatening disease                                                                                                                                                                                                             |
+| **Ongoing management**        | CRVO: control risk factors +/- vasculitis/hypercoagulability workup<br>Retinal detachment: laser/cryotherapy; inform DVLA; vitrectomy                                                                                                                                                                                                                                                                                                                                                                       |
+
+# fundoscopy findings
+because we're all experts at fundoscopy.
+
+|                                                           |                                                                                                                 |
+| --------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| **Retinal detachment**                                    | Absent red reflex<br>May be normal                                                                              |
+| **Central retinal vein occlusion**                        | 'Stormy sunset'<br>Tortuous dilated vessels<br>Optic disc swelling<br>Retinal haemorrhages<br>Cotton wool spots |
+| **Central retinal artery occlusion**                      | Pale retina<br>Cherry red spot at macula                                                                        |
+| **Vitreous haemorrhage**                                  | Large bleeds - retina not visible                                                                               |
+| **[[Giant cell arteritis]] → ischaemic optic neuropathy** | Pale swollen optic disc<br>Cotton wool patches                                                                  |
+| **Wet macular degeneration**                              | Drusen<br>Macular oedema<br>Hard exudate<br>Subretinal haemorrhages                                             |
+
+#ophthal 
+## related topics 
+See [[Acute vision loss scenario]]
+## sources/links 
+https://bestpractice.bmj.com/topics/en-gb/651?q=Retinal%20detachment&c=suggested
+https://eyewiki.org/Retinal_Artery_Occlusion
+
+![[footer]]

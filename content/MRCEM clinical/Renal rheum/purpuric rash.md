@@ -1,0 +1,11 @@
+
+|                               | Headline                                                                                                                                                                                                                                                                                                           |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **History**                   | if unwell - ask about bone marrow suppression (infections, bruising)  <br>➥ DHx*, recent infection, immunisation  <br>➥ personal/family history of mucosal bleeding                                                                                                                                                |
+| **Examination**               |                                                                                                                                                                                                                                                                                                                    |
+| **Diagnostic investigations** | FBC, coag screen<br>Urine dip                                                                                                                                                                                                                                                                                      |
+| **Differentials**             | _unwell_ → acute leukaemia, meningococcal sepsis<br>_If well + abnormal bloods:_ [[Immune thrombocytopenic purpura]]/[[Thrombotic thrombocytopenic purpura]], pancytopaenias, clotting disorders<br>_If well + normal bloods:_ senile purpura, raised SVC pressure, vasculitis ([[Henoch Schonlein purpura]], NAI. |
+
+#dermatology 
+## sources/links 
+Primary care: https://www.pcds.org.uk/clinical-guidance/vasculitis-and-capillaritis
