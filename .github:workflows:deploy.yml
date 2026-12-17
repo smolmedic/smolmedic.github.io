@@ -1,11 +1,9 @@
-- name: Build Quartz site
-  uses: quartz-community/action@v1.0.2
 
 name: Deploy Quartz site to GitHub Pages
  
 on:
   push:
-    branches: [markdown]
+    branches: [main]
   workflow_dispatch:
  
 permissions:
