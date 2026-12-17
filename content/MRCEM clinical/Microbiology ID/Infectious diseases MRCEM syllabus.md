@@ -1,7 +1,13 @@
+---
+publish: true
+created: 2025-07-08T18:05:38.100Z
+modified: 2026-12-17T18:20:35.875Z
+---
 
-|                                                                                         |                                                               |
-| --------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+
+
 | **Clinical Presentations**                                                              | **Condition / Issues**                                        |
+| --------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
 | **IP1.** Fever                                                                          | **IC1.** Influenza                                            |
 | **IP2.** Pyrexia in travellers<br>- [[Dengue fever]], [[Malaria clinical presentation]] | **IC2.** [[Infection in immunocompromised patients]]          |
 | **IP3.** [[Sepsis]]                                                                     | **IC3.** Infestations                                         |

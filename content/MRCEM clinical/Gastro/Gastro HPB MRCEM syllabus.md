@@ -1,7 +1,13 @@
+---
+publish: true
+created: 2025-07-08T18:19:40.801Z
+modified: 2026-12-17T18:20:15.992Z
+---
 
-|                                                              |                                                                                               |
-| ------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
+
+
 | **Clinical Presentations**                                   | **Condition / Issues**                                                                        |
+| ------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
 | **GP1.** Abdominal and loin pain → [[Acute abdomen]]         | **GC1.** Alcohol related liver disease including [[acute alcohol withdrawal]]                 |
 | **GP2.** Abdominal swelling or mass                          | **GC2.** [[Decompensated cirrhosis]] → [[The sick liver patient]] and [[Acute liver failure]] |
 | **GP3.** Ascites - [[Ascitic fluid analysis]]                | **GC3.** [[Dehydration in children]]                                                          |

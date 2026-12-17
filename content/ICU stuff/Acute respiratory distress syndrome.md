@@ -1,3 +1,10 @@
+---
+publish: true
+created: 2024-12-11T13:48:29.084Z
+modified: 2026-12-17T18:12:43.579Z
+---
+
+
 # definition of ARDS
 ## Berlin definition 
 - acute diffuse, inflammatory lung injury

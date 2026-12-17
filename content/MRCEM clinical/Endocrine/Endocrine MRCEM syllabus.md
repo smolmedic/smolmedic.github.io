@@ -1,6 +1,13 @@
-|                                                             |                                                                                       |
+---
+publish: true
+created: 2025-07-08T18:17:55.626Z
+modified: 2026-12-17T18:19:49.648Z
+---
+
+
+
+| Clinical Presentations                                  | Condition / Issues                                                                |
 | ----------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| **Clinical Presentations**                                  | **Condition / Issues**                                                                |
 | **EnP1.** Addisonian Crisis - see [[Adrenal insufficiency]] | **EnC1.** Adrenal disorders                                                           |
 | **EnP2.** [[Hyperglycaemia]]                                | **EnC2.** [[Diabetic ketoacidosis]]                                                   |
 | **EnP3.** [[Hypoglycaemia]]                                 | **EnC3.** Diabetes mellitus & complications including [[diabetic foot]]               |

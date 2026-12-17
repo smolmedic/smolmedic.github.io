@@ -1,3 +1,9 @@
+---
+publish: true
+created: 2025-08-27T06:21:20.176Z
+modified: 2026-12-17T18:12:47.662Z
+---
+
 
 # There is no one perfect tool.
 
