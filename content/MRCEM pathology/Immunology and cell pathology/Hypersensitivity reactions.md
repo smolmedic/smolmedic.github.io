@@ -1,0 +1,9 @@
+| Type       | Description                        | Mediators                            | Examples                                                                                                                                                                          |
+| ---------- | ---------------------------------- | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Type 1** | Allergy (immediate)                | IgE (via eosinophils, mast cells)    | [[Anaphylaxis]]  <br>Atopy  <br>[[asthma]]                                                                                                                                        |
+| **Type 2** | Cytotoxic / Antibody dependent     | IgG  <br>IgM  <br>Complement <br>MAC | Autoimmune haemolytic anaemia<br>Rheumatic fever<br>Goodpastures (anti-GBM) syndrome<br>Pernicious anaemia<br>[[Thrombocytopenia]]<br>[[Graves disease]]<br>[[Myasthenia gravis]] |
+| **Type 3** | Immune complex mediated            | IgG<br>Complement <br>Neutrophils    | SLE  <br>Rheumatoid arthritis  <br>External allergic alveolitis<br>Post streptococcal [[glomerulonephritis]]                                                                      |
+| **Type 4** | Delayed hypersensitivity reactions | T-cells                              | Contact Dermatitis  <br>Mantoux test  <br>Multiple Sclerosis<br>Granulomatous inflammation<br>Scabies<br>Guillan-Barré syndrome                                                   |
+#immune-system 
+
+![[footer]]
