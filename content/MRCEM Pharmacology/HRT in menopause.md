@@ -1,0 +1,11 @@
+
+| Headline                      |                                                                                                                                                                                                                                                                             |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Indication**                | Relief of vasomotor s/s of menopause ≤1y after LMP                                                                                                                                                                                                                          |
+| **Mechanism of action**       | All contain oestrogen. <br>Avoid oestrogen only if uterus present.                                                                                                                                                                                                          |
+| **Advantages**                | +ve effects on mood; can help urge incontinence secondary to bladder epith. thinning                                                                                                                                                                                        |
+| **Important adverse effects** | VTE (↑ risk oral vs transdermal); stroke ?dose-related<br>- CVD (no ↑ risk when started before age 60)<br>- breast cancer (↑ small risk with combined, returns to non-user after stopping HRT)<br>- [[endometrial cancer]] (↑ with oestrogen only)<br>- gallbladder disease |
+| **Administration**            | Topical 1st line for vaginal atrophy, can start top with oral<br>➥➥ Warn re: unscheduled bleeding. Post-menstrual bleeding = 2ww for [[endometrial cancer]]                                                                                                                 |
+
+
+#needs-sources #endocrine #gynae-obstetrics 

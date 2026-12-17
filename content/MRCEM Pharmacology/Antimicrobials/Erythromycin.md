@@ -1,0 +1,14 @@
+
+| Uses:                        | respiratory, skin, oral infections; impetigo; [[diabetic foot]] infection<br>Also prokinetic                                                                                                                                                           |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Spectrum**                 | Gram +ve and -ve - including [[MRCEM pathology/Microbiology/Mycoplasma pneumonia]] and [[MRCEM clinical/Microbiology/Legionella pneumonia\|Legionella pneumonia]]                                                                                      |
+| **Mechanisms of resistance** | - efflux mechanisms<br>- methylation of ribosomal binding site                                                                                                                                                                                         |
+| **Mechanism of action**      | Inhibits bacterial protein synthesis by inhibiting translocation of tRNA - binds to 50S ribosomal subunit<br>Bacteriostatic and bacteriocidal                                                                                                          |
+| **Dose**                     | typically 250-500mg QDS                                                                                                                                                                                                                                |
+| **Pharmacokinetics**         | **Absorption** PO, IV<br>**Distribution** poor CSF penetrance<br>**Metabolism** liver<br>**Elimination** urine. t½ 1.5h                                                                                                                                |
+| **Time course of action**    |                                                                                                                                                                                                                                                        |
+| **Adverse effects**          | [[haemolytic anaemia]]<br>GI upset - prokinetic<br>Pancreatitis<br>[[QT prolongation]]<br><br>**Important drug interactions:** <br>- P450 inhibitor (i.e. ↓ clearance in drugs metabolised by P450) - i.e. ↑ warfarin effect <br>- ↑ effect of statins |
+|                              |                                                                                                                                                                                                                                                        |
+
+
+#antibiotics 
