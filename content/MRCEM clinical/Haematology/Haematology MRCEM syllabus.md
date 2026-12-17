@@ -1,6 +1,13 @@
-|                                                |                                                                                    |
-| ---------------------------------------------- | ---------------------------------------------------------------------------------- |
+---
+publish: true
+created: 2025-07-08T18:05:24.570Z
+modified: 2026-12-17T18:20:26.262Z
+---
+
+
+
 | **Clinical Presentations**                     | **Condition / Issues**                                                             |
+| ---------------------------------------------- | ---------------------------------------------------------------------------------- |
 | **HP1.** [[Anaemia]]; [[MAHA]]                 | **HC1.** [[Anticoagulant reversal]]                                                |
 | **HP2.** [[Bruising and spontaneous bleeding]] | **HC2.**[[Disseminated intravascular coagulation\|DIC]]                            |
 | **HP3.** Massive haemorrhage                   | **HC3.** [[Haemophilia]]                                                           |

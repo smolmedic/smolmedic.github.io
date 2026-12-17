@@ -1,3 +1,11 @@
+---
+publish: true
+created: 2025-07-08T18:06:07.256Z
+modified: 2026-12-17T18:32:00.534Z
+---
+
+
+
 | **Clinical Presentations**                               | **Condition / Issues**                          |
 | -------------------------------------------------------- | ----------------------------------------------- |
 | **MaP1.** Dental pain                                    | **MaC1.** Dental abscess → [[Dental infection]] |
