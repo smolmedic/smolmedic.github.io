@@ -1,3 +1,10 @@
+---
+publish: true
+created: 2026-02-02T20:47:47.840Z
+modified: 2026-12-17T18:11:52.540Z
+---
+
+
 # anatomy
 - https://teachmeanatomy.info/
 # physiology
